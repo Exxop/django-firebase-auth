@@ -1,21 +1,22 @@
 from django.shortcuts import render, redirect
 from django.contrib.auth import logout
 import firebase
+import pyrebase
 
 
-config = { 
-   'apiKey': "AIzaSyALZPh3aSkY3nh_J6xDVUOBtIqKcaY4VTc",
-   'authDomain': "django1-project.firebaseapp.com",
-   "databaseURL": "https://django1-project-default-rtdb.firebaseio.com/",
-    'projectId': "django1-project",
-   'storageBucket': "django1-project.appspot.com",
-   'messagingSenderId': "137756756811",
-   'appId': "1:137756756811:web:02041d586e745bf4a836ce",
+config = {
+  'apiKey': "",
+  'authDomain': "",
+  'projectId': "7",
+  'storageBucket': "",
+  'messagingSenderId': "",
+  'appId': ""
 }
 
 
 
-firebases = firebase.initialize_app(config)
+
+firebases = pyrebase.initialize_app(config)
 
 # set up database
 db = firebases.database()

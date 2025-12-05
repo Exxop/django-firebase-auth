@@ -12,7 +12,7 @@ urlpatterns = [
     path('post_create', post_create, name='post_create'),
     path('reset/', reset),
     path('postReset/', postReset),
-    path('facebook', firebase_facebook, name='facebook'),
+    # path('facebook', firebase_facebook, name='facebook'),
 
     # path('logout', logout, name='logout'),
 ]
